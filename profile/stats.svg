@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estat&#237;sticas do GitHub de Pedro Victor, Rank: C+</title>
-        <desc id="descId">Total de estrelas: 7, Total de Commits  : 502, Total de PRs: 5, Total de Issues: 0, Contribuiu para (ano passado): 8</desc>
+        <desc id="descId">Total de estrelas: 7, Total de Commits  : 502, Total de PRs: 5, Total de Issues: 0, Contribuiu para (ano passado): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -229,7 +229,7 @@
         x="274.01"
         y="12.5"
         data-testid="contribs"
-      >8</text>
+      >7</text>
     </g>
   </g>
     </svg>
